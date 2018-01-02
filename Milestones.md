@@ -4,6 +4,7 @@
 
 2. Add areas loading/unloading (generate the 4 areas that are the closest to the camera, and switch seamlessly from one to another)
 
+-unload areas too far away from player
 3. Generate stars (big bright yellow/blue/red bodies) along a helicoidal galaxy pattern, but super far from each other of course. Add a star at 0:0 as a sample.
 
 4. Generate planets around stars
